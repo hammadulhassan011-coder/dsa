@@ -4,6 +4,22 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 8 — 2026-11-28
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **013** | Recursion | Recursion Using Parameters | Easy | ✅ Completed | [`8th_day.py`](./8th_day.py), [`8th_day2.py`](./8th_day2.py), [`013_recursion_parameters.py`](./topics/02-recursion-and-backtracking/013_recursion_parameters.py) | • **Printing X, N times (`8th_day.py`):** Decrement parameter `n` until base case `n == 0`.<br>• **Printing 1 to N (`8th_day2.py`):** Increment parameter `i` until `i > n`.<br>• **Time Complexity:** $O(N)$ — exactly $N$ function calls.<br>• **Space Complexity:** $O(N)$ — auxiliary call stack frames.<br>• *Best Practice:* Passing state via parameters avoids global variables and keeps functions pure. |
+
+---
+
+### 🌟 Day 7 — 2026-11-27
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **012** | Recursion | Introduction to Recursion & Call Stack | Easy | ✅ Completed | [`7th_day.py`](./7th_day.py), [`7th_day2.py`](./7th_day2.py), [`012_recursion_intro.py`](./topics/02-recursion-and-backtracking/012_recursion_intro.py) | • **Base Condition:** Prevents infinite recursion and stack overflow (`RecursionError`).<br>• **Forward Execution (`7th_day.py`):** Code before `greet()` executes while pushing to call stack.<br>• **Stack Unwinding / Backtracking (`7th_day2.py`):** Code after `greet()` executes in reverse order as stack frames pop.<br>• **Time & Space Complexity:** $O(N)$ Time, $O(N)$ Call Stack Depth. |
+
+---
+
 ### 🌟 Day 6 — 2026-11-26
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
