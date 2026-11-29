@@ -4,6 +4,22 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 10 — 2026-11-29
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **015** | Recursion | Factorial of a Number (Functional Recursion) | Easy | ✅ Completed | [`10th_day2.py`](./10th_day2.py) & [`015_factorial.py`](./topics/02-recursion-and-backtracking/015_factorial.py) | • **Recurrence Relation:** $n! = n \times (n - 1)!$ with base cases $0! = 1$ and $1! = 1$.<br>• Computation occurs during return/stack unwinding.<br>• **Time Complexity:** $O(N)$ — $N$ recursive calls.<br>• **Space Complexity:** $O(N)$ — call stack depth of $N$ frames. |
+
+---
+
+### 🌟 Day 9 — 2026-11-29
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **014** | Recursion | Functional vs Parameterized Recursion (Sum 1 to N) | Easy | ✅ Completed | [`9th_day.py`](./9th_day.py), [`10th_day.py`](./10th_day.py), [`014_functional_recursion_sum.py`](./topics/02-recursion-and-backtracking/014_functional_recursion_sum.py) | • **Parameterized (`9th_day.py`):** Passes running sum as parameter `fun(sum + i, i + 1, n)` and prints/returns at base case.<br>• **Functional (`10th_day.py`):** Breaks into subproblem $f(n) = n + f(n - 1)$ with base case $f(1) = 1$. Returns value directly without extra parameters.<br>• **Time & Space Complexity:** $O(N)$ Time, $O(N)$ Call Stack Depth. |
+
+---
+
 ### 🌟 Day 8 — 2026-11-28
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
