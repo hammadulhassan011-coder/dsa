@@ -12,6 +12,8 @@ PROJECT_DIR="/home/hammad/project/dsa"
 PLAYLIST_URL="https://youtube.com/playlist?list=PLhR2IpV1b2FwWwviBHRrR118YAaSlyhTU&si=q0sPCdlg3LjogugN"
 
 echo "=== Initializing DSA Study & Dev Environment ==="
+echo "Working from: $(pwd)"
+echo "Project Path: $PROJECT_DIR"
 
 # 1. Open Firefox with the DSA Playlist
 echo "[1/2] Opening Firefox with Code & Debug DSA Python Course..."
@@ -27,7 +29,6 @@ sleep 1
 # 2. Open Working Antigravity IDE (Snap version)
 echo "[2/2] Opening Antigravity IDE application..."
 SNAP_ANTIGRAVITY="/snap/bin/antigravity-ide-snap.antigravity-ide"
-
 if [ -x "$SNAP_ANTIGRAVITY" ]; then
     env -u ELECTRON_RUN_AS_NODE nohup "$SNAP_ANTIGRAVITY" "$PROJECT_DIR" >/dev/null 2>&1 &
 elif command -v antigravity-ide >/dev/null 2>&1; then
