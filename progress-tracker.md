@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 11 — 2026-12-01
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **016** | Recursion | Reverse an Array Using Recursion | Easy | ✅ Completed | [`11th_day.py`](./11th_day.py), [`11th_day2.py`](./11th_day2.py), [`016_reverse_array_recursion.py`](./topics/02-recursion-and-backtracking/016_reverse_array_recursion.py) | • **Out-of-place (`11th_day.py`):** Recurse from `index = len(num) - 1` down to `0`, appending to `result` ($O(N)$ Time, $O(N)$ extra space + $O(N)$ call stack).<br>• **In-place Two-Pointer (`11th_day2.py`):** Swap `num[l]` and `num[r]` and recurse with `(l + 1, r - 1)` until `l >= r` ($O(N)$ Time, $O(N)$ call stack, $O(1)$ auxiliary array space). |
+
+---
+
 ### 🌟 Day 10 — 2026-11-29
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |

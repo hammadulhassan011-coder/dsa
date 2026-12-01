@@ -2,7 +2,7 @@
 
 **Course Module:** `02-recursion-and-backtracking`  
 **Overview:** Functional vs Parameterized Recursion, Factorial, Array reversal, Fibonacci, Subsequences, Combination Sum I/II/III, N-Queens, Rat in a Maze  
-**Status:** 🟡 In Progress (Lectures 012 – 015 Completed)
+**Status:** 🟡 In Progress (Lectures 012 – 016 Completed)
 
 ## 📺 Video Lectures in this Module
 
@@ -12,8 +12,8 @@
 | 013 | DSA Python Course 2025 - Recursion Using Parameters - Part 13 [Hindi] | Code & Debug | ✅ Completed | [`013_recursion_parameters.py`](./013_recursion_parameters.py) |
 | 014 | DSA Python Course 2025 - What is Functional Recursion? - Part 14 [Hindi] | Code & Debug | ✅ Completed | [`014_functional_recursion_sum.py`](./014_functional_recursion_sum.py) |
 | 015 | DSA Python Course 2025 - Find the Factorial of a Number - Part 15 [Hindi] | Code & Debug | ✅ Completed | [`015_factorial.py`](./015_factorial.py) |
-| 016 | DSA in Python Course - Reverse an Array Using Recursion - Part 16 [Hindi] | Code & Debug | ⚪ Next Up | - |
-| 017 | DSA in Python Course- Check if a String is Palindrome or Not - Part 17 [Hindi] | Code & Debug | ⚪ Planned | - |
+| 016 | DSA in Python Course - Reverse an Array Using Recursion - Part 16 [Hindi] | Code & Debug | ✅ Completed | [`016_reverse_array_recursion.py`](./016_reverse_array_recursion.py) |
+| 017 | DSA in Python Course- Check if a String is Palindrome or Not - Part 17 [Hindi] | Code & Debug | ⚪ Next Up | - |
 | 018 | DSA in Python Course - Find the Fibonacci Number - Part 18 [Hindi] | Code & Debug | ⚪ Planned | - |
 | 069 | DSA in Python Course - Remove Duplicates from a Sorted Doubly Linked List | GFG Practice | Part 167 | ⚪ Planned | - |
 | 070 | DSA in Python - Introduction to Bit Manipulation | AND, OR, XOR, NOT, Shift Operations - Part 64 | ⚪ Planned | - |
