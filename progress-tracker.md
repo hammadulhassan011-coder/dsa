@@ -4,6 +4,23 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 13 — 2026-12-02
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **018** | Recursion | Find the Fibonacci Number (Multiple Recursion Calls) | Easy | ✅ Completed | [`13th_day.py`](./13th_day.py) & [`018_fibonacci_number.py`](./topics/02-recursion-and-backtracking/018_fibonacci_number.py) | • **Recurrence:** $F(n) = F(n - 1) + F(n - 2)$ with base case $n \le 1 \rightarrow n$.<br>• **Time Complexity:** $O(2^N)$ — exponential branching.<br>• **Space Complexity:** $O(N)$ — maximum call stack depth. |
+| **019** | Sorting | Selection Sort | Easy | ✅ Completed | [`13th_day2.py`](./13th_day2.py) & [`019_selection_sort.py`](./topics/03-sorting-algorithms/019_selection_sort.py) | • **Approach:** Repeatedly find minimum element in unsorted suffix `[i..n-1]` and swap with `arr[i]`.<br>• **Time Complexity:** $O(N^2)$ — nested loops in all cases.<br>• **Space Complexity:** $O(1)$ — in-place sorting. |
+
+---
+
+### 🌟 Day 12 — 2026-12-01
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **017** | Recursion | Check if a String is Palindrome or Not | Easy | ✅ Completed | [`12th_day.py`](./12th_day.py) & [`017_string_palindrome.py`](./topics/02-recursion-and-backtracking/017_string_palindrome.py) | • **Two-Pointer Recursion:** Compare `s[l]` and `s[r]`, recurse on `(l + 1, r - 1)` until `l >= r`.<br>• **Time Complexity:** $O(N)$ — at most $N/2$ comparisons.<br>• **Space Complexity:** $O(N)$ — call stack depth of $N/2$ frames. |
+
+---
+
 ### 🌟 Day 11 — 2026-12-01
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
