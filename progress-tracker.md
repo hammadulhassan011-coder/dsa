@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 14 — 2026-12-04
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **020** | Sorting | Bubble Sort | Easy | ✅ Completed | [`14th_day.py`](./14th_day.py) & [`020_bubble_sort.py`](./topics/03-sorting-algorithms/020_bubble_sort.py) | • **Approach:** Repeatedly swap adjacent out-of-order elements, bubbling the largest to the end on each pass, with `swapped` flag for early exit.<br>• **Time Complexity:** $O(N^2)$ worst/average, $O(N)$ best case (already sorted).<br>• **Space Complexity:** $O(1)$ — in-place sorting. |
+
+---
+
 ### 🌟 Day 13 — 2026-12-02
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
