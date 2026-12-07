@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 15 — 2026-12-07
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **021** | Sorting | Insertion Sort | Easy | ✅ Completed | [`15th_day.py`](./15th_day.py) & [`021_insertion_sort.py`](./topics/03-sorting-algorithms/021_insertion_sort.py) | • **Approach:** Pick `key = arr[i]` and shift larger elements in `arr[0..i-1]` one position right (`arr[j + 1] = arr[j]`), then insert `key` at `arr[j + 1]`.<br>• **Time Complexity:** $O(N^2)$ worst/average, $O(N)$ best case (already sorted).<br>• **Space Complexity:** $O(1)$ — in-place sorting. |
+
+---
+
 ### 🌟 Day 14 — 2026-12-04
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
