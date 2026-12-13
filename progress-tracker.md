@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 16 — 2026-12-13
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **022** | Sorting | Merge Sort (Divide & Conquer) | Medium | ✅ Completed | [`16th_day.py`](./16th_day.py) & [`022_merge_sort.py`](./topics/03-sorting-algorithms/022_merge_sort.py) | • **Divide:** Split `arr[l..r]` at `mid = (l + r) // 2` and recursively sort both halves.<br>• **Conquer:** Merge two sorted subarrays `left` and `right` back into `arr[l..r]`.<br>• **Time Complexity:** $O(N \log N)$ in all cases.<br>• **Space Complexity:** $O(N)$ — temporary arrays during merge + $O(\log N)$ call stack. |
+
+---
+
 ### 🌟 Day 15 — 2026-12-07
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
