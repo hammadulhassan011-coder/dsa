@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 18 — 2026-12-16
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **024** | Arrays | Find the Largest Element in an Array | Easy | ✅ Completed | [`18th_day.py`](./18th_day.py) & [`024_largest_element.py`](./topics/04-arrays-and-matrices/024_largest_element.py) | • **Approach:** Initialize `greater = float("-inf")` and scan once, updating whenever `nums[i] > greater`.<br>• **Time Complexity:** $O(N)$ — single pass.<br>• **Space Complexity:** $O(1)$ — constant extra space. |
+
+---
+
 ### 🌟 Day 17 — 2026-12-16
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |

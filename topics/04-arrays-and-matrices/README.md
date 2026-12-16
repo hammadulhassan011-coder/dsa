@@ -7,8 +7,8 @@
 
 | # | Lecture Title | Status |
 |---|---|:---:|
-| 024 | DSA in Python Course - Find the Largest Element in an Array - Part 24 [Hindi] | Code & Debug | ⚪ Not Started |
-| 025 | DSA in Python Course - Find the Second Largest Element in an Array Without Sorting - Part 25 | ⚪ Not Started |
+| 024 | DSA in Python Course - Find the Largest Element in an Array - Part 24 [Hindi] | Code & Debug | ✅ Completed (`024_largest_element.py`) |
+| 025 | DSA in Python Course - Find the Second Largest Element in an Array Without Sorting - Part 25 | ⚪ Next Up |
 | 026 | DSA in Python Course - Check if an Array is Sorted - Part 26 [Hindi] | Code & Debug | ⚪ Not Started |
 | 027 | DSA in Python Course - Remove Duplicates from a Sorted Array - Part 27 [Hindi] | Code & Debug | ⚪ Not Started |
 | 028 | DSA in Python Course - Right Rotate an Array by One Place - Part 28 [Hindi] | Code & Debug | ⚪ Not Started |
