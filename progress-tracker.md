@@ -4,6 +4,14 @@ Keep track of your daily study session, lecture numbers, problems solved, and ke
 
 ---
 
+### 🌟 Day 17 — 2026-12-16
+
+| Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
+|:---:|---|---|:---:|:---:|---|---|
+| **023** | Sorting | Quick Sort (Divide & Conquer) | Medium | ✅ Completed | [`17th_day.py`](./17th_day.py) & [`023_quick_sort.py`](./topics/03-sorting-algorithms/023_quick_sort.py) | • **Partition:** Pick `arr[low]` as pivot, move `i` right (`<= pivot`) and `j` left (`> pivot`), swap out-of-order pairs, then place pivot at `j`.<br>• **Time Complexity:** $O(N \log N)$ average/best, $O(N^2)$ worst case.<br>• **Space Complexity:** $O(\log N)$ average call stack ($O(1)$ auxiliary array space).<br>• **Milestone:** Module 03 (Sorting Algorithms) completed! 🎉 |
+
+---
+
 ### 🌟 Day 16 — 2026-12-13
 
 | Lecture # | Module | Problem / Concept | Difficulty | Status | Solution Files | Notes & Key Takeaways |
